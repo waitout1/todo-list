@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"D:\\\\ClaudeCodeWorkspace\\\\study\\\\todo-list\\\\todo-list\\\\src\\\\app\"\" 2>/dev/null || ls -la D:/ClaudeCodeWorkspace/study/todo-list/todo-list/src/app/ 2>/dev/null || find D:/ClaudeCodeWorkspace/study/todo-list -name \"*.tsx\" -o -name \"*.ts \")"
+    ]
+  }
+}
