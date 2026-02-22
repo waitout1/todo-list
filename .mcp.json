@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "monet-mcp": {
+      "url": "https://www.monet.design/api/remote/mcp",
+      "headers": {
+        "Authorization": "Bearer mk_47a164c39cb9bd7b4e1e109bc3237e8736ac9699aef2ca8473b6a137fada131d"
+      }
+    }
+  }
+}
